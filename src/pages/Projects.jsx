@@ -2,6 +2,14 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "My Portfolio",
+    description:
+      "This very site — a responsive, animated portfolio showcasing my work, built with React, TailwindCSS, and Framer Motion.",
+    tech: ["React", "TailwindCSS", "Framer Motion", "Vite"],
+    github: "https://github.com/lateefat1-ajayi/Web2-Portfolio",
+    live: "https://thedevlateefat.netlify.app/",
+  },
+  {
     title: "Rent Direct",
     description:
       "A full-stack web app that connects landlords and tenants directly — removing middlemen from the rental process. Includes secure authentication, lease documents, and a smooth user experience.",

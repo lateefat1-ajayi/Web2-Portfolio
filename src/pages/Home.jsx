@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <section
       className="min-h-screen flex flex-col justify-center items-center text-center px-6 text-slate-100 
-      bg-gradient-to-r from-teal-400 via-blue-500 to-purple-600 bg-[length:300%_300%] animate-gradientMove"
+      bg-gradient-to-r from-teal-400 via-blue-500 to-purple-600 bg-[length:400%_400%] animate-gradientMove"
     >
       {/* Intro Text */}
       <motion.h2
@@ -14,7 +14,7 @@ export default function Home() {
         transition={{ duration: 0.6 }}
         className="text-lg sm:text-xl text-teal mb-2 tracking-wide uppercase"
       >
-        Hi, I'm Lateefat 👋🏽
+        Hi, I'm Lateefat Ajayi 👋🏽
       </motion.h2>
 
       <motion.h1
